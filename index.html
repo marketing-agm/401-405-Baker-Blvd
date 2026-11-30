@@ -572,7 +572,7 @@ html{scrollbar-width:thin; scrollbar-color:var(--line-strong) transparent;}
 /* two columns of deliverables, so a stage stays short and each line reads */
 .phase .checklist{grid-column:2; grid-row:2; grid-template-columns:1fr 1fr; gap:11px 40px; margin:0;}
 .phase .checklist li{font-size:12.8px; line-height:1.6; padding-left:18px;}
-.phase .checklist li::before{content:""; position:absolute; left:0; top:8px; width:9px; height:1.5px; background:var(--accent); border:none; border-radius:0;}
+.phase .checklist li::before{content:""; position:absolute; left:1px; top:8px; width:6px; height:6px; background:var(--accent); border:none; border-radius:50%;}
 .phase .checklist li::after{display:none;}
 
 @media(max-width:980px){
@@ -617,7 +617,7 @@ html{scrollbar-width:thin; scrollbar-color:var(--line-strong) transparent;}
 }
 .checklist.plain li::before, .checklist.plain li::after{display:none;}
 .checklist.plain li{padding-left:18px;}
-.checklist.plain li:before{content:""; display:block; position:absolute; left:0; top:9px; width:7px; height:1.5px; background:var(--accent);}
+.checklist.plain li:before{content:""; display:block; position:absolute; left:1px; top:8px; width:6px; height:6px; border-radius:50%; background:var(--accent);}
 
 /* ============================================================
    WHAT OWNERSHIP STOPS DOING: a two-column swap
@@ -1104,7 +1104,7 @@ html{scrollbar-width:thin; scrollbar-color:var(--line-strong) transparent;}
               <p class="bio-body">Alix is Ownership&rsquo;s point of contact for both buildings. Alix runs daily operations, holds the vendor relationships, reviews every invoice before payment, prepares the monthly report for each entity and brings Ownership the decisions that require approval.</p>
               <div class="bio-sub">On these buildings</div>
               <p class="bio-body">Alix leads the handover from the current manager and the lease and NNN review in the first thirty days, then tracks rent and escalations, answers tenant, owner and lender inquiries, processes the payables that belong to each entity and prepares the financial reports, along with the rest of the day-to-day work.</p>
-              <p class="bio-body">Alix works alongside Steve on the preventative maintenance program and with Justin on capital planning, so the condition of each building feeds straight into its budget and the monthly report.</p>
+              <p class="bio-body">Alix works alongside Steven on the preventative maintenance program and with Justin on capital planning, so the condition of each building feeds straight into its budget and the monthly report.</p>
               <div class="bio-facts">
                 <div class="bio-fact"><div class="bf-k">Role</div><div class="bf-v">Property Manager, 401 Baker LLC and 405 Baker LLC</div></div>
                 <div class="bio-fact"><div class="bf-k">Supported by</div><div class="bf-v">Building engineer, construction and facilities, accounting and a paralegal</div></div>
@@ -1120,15 +1120,15 @@ html{scrollbar-width:thin; scrollbar-color:var(--line-strong) transparent;}
           <div class="people">
             <div class="person">
               <div class="p-role">Building Engineer</div>
-              <div class="p-name">Steve <span class="tbd">[Last name]</span></div>
+              <div class="p-name">Steven Burgess</div>
               <div class="p-desc">Walks both buildings on a set schedule, runs the preventative maintenance program, handles minor repairs directly, checks vendor work before invoices are approved and is the first set of trained eyes on a roof, boiler or sprinkler problem.</div>
-              <div class="p-contact"><span class="tbd">[Direct line &middot; email]</span></div>
+              <div class="p-contact">206.843.5292 &middot; sburgess@agm.construction</div>
             </div>
             <div class="person">
               <div class="p-role">Director of Construction and Facilities</div>
-              <div class="p-name">Justin <span class="tbd">[Last name]</span></div>
+              <div class="p-name">Justin Totten</div>
               <div class="p-desc">Oversees the building engineer and the five-year capital plan for each building. Scopes and bids capital work, roof, heating and paving replacements and tenant improvements, and supervises the contractors through closeout.</div>
-              <div class="p-contact"><span class="tbd">[Direct line &middot; email]</span></div>
+              <div class="p-contact">206.843.5280 &middot; jtotten@agm.construction</div>
             </div>
             <div class="person">
               <div class="p-role">Director of Accounting and Finance</div>
@@ -1177,7 +1177,7 @@ html{scrollbar-width:thin; scrollbar-color:var(--line-strong) transparent;}
                 <li>NNN charges compared line by line with what each lease allows to be recovered</li>
                 <li>Missed or under-billed expenses identified, with the amount and a recommendation, including whether prior-year amounts can still be recovered</li>
                 <li>Tenant insurance certificates collected and checked against the lease limits</li>
-                <li>Initial property condition inspection of both buildings by Steve, roof to paving, with a dated photographic record and a written condition report</li>
+                <li>Initial property condition inspection of both buildings by Steven, roof to paving, with a dated photographic record and a written condition report</li>
               </ul>
             </div>
             <div class="phase">
@@ -1708,20 +1708,20 @@ html{scrollbar-width:thin; scrollbar-color:var(--line-strong) transparent;}
             </div>
             <div class="contact">
               <div class="c-k">Building Engineer</div>
-              <div class="c-name">Steve <span class="tbd">[Last name]</span></div>
+              <div class="c-name">Steven Burgess</div>
               <div class="c-role">Preventative maintenance, site visits and vendor quality control</div>
               <div class="c-lines">
-                <div class="c-line"><span class="cl-k">Direct</span><span class="cl-v"><span class="tbd">[Direct line]</span></span></div>
-                <div class="c-line"><span class="cl-k">Email</span><span class="cl-v"><span class="tbd">[Email]</span></span></div>
+                <div class="c-line"><span class="cl-k">Phone</span><span class="cl-v"><a href="tel:+12068435292">206.843.5292</a></span></div>
+                <div class="c-line"><span class="cl-k">Email</span><span class="cl-v"><a href="mailto:sburgess@agm.construction">sburgess@agm.construction</a></span></div>
               </div>
             </div>
             <div class="contact">
               <div class="c-k">Construction &amp; Facilities</div>
-              <div class="c-name">Justin <span class="tbd">[Last name]</span></div>
+              <div class="c-name">Justin Totten</div>
               <div class="c-role">Director of Construction and Facilities</div>
               <div class="c-lines">
-                <div class="c-line"><span class="cl-k">Direct</span><span class="cl-v"><span class="tbd">[Direct line]</span></span></div>
-                <div class="c-line"><span class="cl-k">Email</span><span class="cl-v"><span class="tbd">[Email]</span></span></div>
+                <div class="c-line"><span class="cl-k">Phone</span><span class="cl-v"><a href="tel:+12068435280">206.843.5280</a></span></div>
+                <div class="c-line"><span class="cl-k">Email</span><span class="cl-v"><a href="mailto:jtotten@agm.construction">jtotten@agm.construction</a></span></div>
               </div>
             </div>
             <div class="contact">

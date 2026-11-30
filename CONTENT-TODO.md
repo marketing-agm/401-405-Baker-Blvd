@@ -7,8 +7,6 @@ Draft started 2026-11-20 from the Seneca proposal. Every open item below shows i
 
 | Item | Where | Who |
 |---|---|---|
-| Steve's last name, direct line and email (Building Engineer) | Slide 02 (Supporting Team), slide 09 (Contact) | Leary |
-| Justin's last name, direct line and email (Director of Construction and Facilities) | Slide 02 (Supporting Team), slide 09 (Contact) | Leary |
 | Draft management agreement PDF (one per LLC, same terms) and link on the button | Slide 09, Ready to Proceed | Makenzie |
 | Signature title under Courtney Severson (currently "AGM Real Estate Group") | Cover | Courtney |
 | Build the PDF and enable the Download PDF button | Cover | After the above |
@@ -29,6 +27,12 @@ Draft started 2026-11-20 from the Seneca proposal. Every open item below shows i
 - Photos: 401 and 405 replaced with better assessor frontages, cropped and enhanced (still 400 x 300
   sources, upscaled). Aerials re-exported at higher resolution and colour-corrected. Real photography
   would still be an improvement.
+
+## Changes of 2026-11-30 (third round)
+- Steven Burgess (Building Engineer, 206.843.5292, sburgess@agm.construction) and Justin Totten
+  (Director of Construction and Facilities, 206.843.5280, jtotten@agm.construction) filled in.
+  Their numbers are labelled "Phone" on the contact page.
+- List markers in the 90-day plan changed from dashes to round bullets.
 
 ## Assumptions to confirm
 - **Onboarding fee.** Shown as a single one-time $2,000, not per property. Confirm whether it is $2,000
