@@ -33,6 +33,9 @@ friend and who have not been involved in day-to-day operations. The copy follows
 - **First 30 days: lease review and NNN review.** Slide 03 runs Day 1-10 handover from the current
   manager, Day 11-30 Lease & NNN Review, then reports and outcome. A block lists the recoverable
   expense categories checked.
+- **Team and fees (2026-11-30):** Alix Vanwagoner is Property Manager, with Steve (Building
+  Engineer) and Justin (Director of Construction and Facilities). 5% of gross rents, $1,000 minimum at
+  401 and $1,500 at 405, $2,000 onboarding.
 - **Removed:** the vacancy scope and $750 interim fee, the marketing broker, "Packaged for Sale", the
   environmental-site section and the Seneca agreement PDF.
 
@@ -61,7 +64,7 @@ Serve the folder (the images use root-relative paths), e.g. `python3 -m http.ser
 
 ## PDF version
 Not built yet. The cover's Download PDF button is inert (`aria-disabled="true"`) until it is. Once the
-fees are in, run:
+remaining placeholders are filled in, run:
 
 ```
 node scripts/build-pdf.js

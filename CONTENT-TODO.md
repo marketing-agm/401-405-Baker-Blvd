@@ -7,17 +7,26 @@ Draft started 2026-11-20 from the Seneca proposal. Every open item below shows i
 
 | Item | Where | Who |
 |---|---|---|
-| Management fee (% of gross rents), monthly minimum per property, onboarding fee per property | Slide 08, fee card 1 | Herman |
-| Building engineer hourly rate | Slide 08, fee card 2 | Herman |
-| Building engineer name, direct line and email | Slide 02 (Supporting Team), slide 09 (Contact) | Leary |
+| Steve's last name, direct line and email (Building Engineer) | Slide 02 (Supporting Team), slide 09 (Contact) | Leary |
+| Justin's last name, direct line and email (Director of Construction and Facilities) | Slide 02 (Supporting Team), slide 09 (Contact) | Leary |
 | Tenants, suites and lease expirations for each building | Slide 01, Tenancy & Lease Status | Leary / Ownership |
 | Draft management agreement PDF (one per LLC, same terms) and link on the button | Slide 09, Ready to Proceed | Makenzie |
 | Cover letter review | Cover | Leary (said they will assist) |
 | Build the PDF and enable the Download PDF button | Cover | After the above |
 
+## Changes of 2026-11-30
+- Team: Alix Vanwagoner is the Property Manager. Cindy Miller removed throughout. Steve added as
+  Building Engineer and Justin as Director of Construction and Facilities.
+- Fees: 5% of gross rents at both properties, $1,000 monthly minimum at 401 and $1,500 at 405,
+  one-time $2,000 onboarding fee with a footnote on out-of-scope forensic accounting. Building
+  engineer shows "Hourly Rate".
+- First 90 Days, Day 11-30: now "Lease Review & Inspection", with the initial property condition
+  inspection.
+- Next Steps: "Walk the buildings" removed. Step 01 is signing the agreements.
+
 ## Assumptions to confirm
-- **Property manager.** Cindy Miller is named as the manager, carried over from Seneca. Change if
-  another manager is assigned.
+- **Onboarding fee.** Shown as a single one-time $2,000, not per property. Confirm whether it is $2,000
+  in total or $2,000 for each LLC.
 - **Both buildings are leased on NNN terms.** Taken from the email's request to review NNN charges.
   Neither building appears in current Tukwila for-lease listings; both had marketing listings in 2024
   and tenant-improvement permits in 2024-25.
