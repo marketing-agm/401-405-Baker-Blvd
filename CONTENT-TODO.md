@@ -9,9 +9,8 @@ Draft started 2026-11-20 from the Seneca proposal. Every open item below shows i
 |---|---|---|
 | Steve's last name, direct line and email (Building Engineer) | Slide 02 (Supporting Team), slide 09 (Contact) | Leary |
 | Justin's last name, direct line and email (Director of Construction and Facilities) | Slide 02 (Supporting Team), slide 09 (Contact) | Leary |
-| Tenants, suites and lease expirations for each building | Slide 01, Tenancy & Lease Status | Leary / Ownership |
 | Draft management agreement PDF (one per LLC, same terms) and link on the button | Slide 09, Ready to Proceed | Makenzie |
-| Cover letter review | Cover | Leary (said they will assist) |
+| Signature title under Leary Labanlic (currently "AGM Real Estate Group") | Cover | Leary |
 | Build the PDF and enable the Download PDF button | Cover | After the above |
 
 ## Changes of 2026-11-30
@@ -23,6 +22,13 @@ Draft started 2026-11-20 from the Seneca proposal. Every open item below shows i
 - First 90 Days, Day 11-30: now "Lease Review & Inspection", with the initial property condition
   inspection.
 - Next Steps: "Walk the buildings" removed. Step 01 is signing the agreements.
+
+## Changes of 2026-11-30 (second round)
+- Cover letter replaced with Leary's text, addressed to Tad and Craig, signed by Leary Labanlic.
+- Property: tenant placeholder removed; "In the first 30 days" and the Two Entities opening reworded.
+- Photos: 401 and 405 replaced with better assessor frontages, cropped and enhanced (still 400 x 300
+  sources, upscaled). Aerials re-exported at higher resolution and colour-corrected. Real photography
+  would still be an improvement.
 
 ## Assumptions to confirm
 - **Onboarding fee.** Shown as a single one-time $2,000, not per property. Confirm whether it is $2,000
