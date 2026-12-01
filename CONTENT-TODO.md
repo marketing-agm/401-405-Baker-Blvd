@@ -15,7 +15,7 @@ Draft started 2026-11-20 from the Seneca proposal. Every open item below shows i
 - Team: Alix Vanwagoner is the Property Manager. Cindy Miller removed throughout. Steve added as
   Building Engineer and Justin as Director of Construction and Facilities.
 - Fees: 5% of gross rents at both properties, $1,000 monthly minimum at 401 and $1,500 at 405,
-  one-time $2,000 onboarding fee with a footnote on out-of-scope forensic accounting. Building
+  one-time onboarding fee of $2,000 in total ($1,000 per property) with a footnote on out-of-scope forensic accounting. Building
   engineer shows "Hourly Rate".
 - First 90 Days, Day 11-30: now "Lease Review & Inspection", with the initial property condition
   inspection.
@@ -35,8 +35,6 @@ Draft started 2026-11-20 from the Seneca proposal. Every open item below shows i
 - List markers in the 90-day plan changed from dashes to round bullets.
 
 ## Assumptions to confirm
-- **Onboarding fee.** Shown as a single one-time $2,000, not per property. Confirm whether it is $2,000
-  in total or $2,000 for each LLC.
 - **Both buildings are leased on NNN terms.** Taken from the email's request to review NNN charges.
   Neither building appears in current Tukwila for-lease listings; both had marketing listings in 2024
   and tenant-improvement permits in 2024-25.
