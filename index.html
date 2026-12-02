@@ -271,8 +271,10 @@ em{font-style:italic;}
 .fee-card .fc-unit{font-size:12px; color:var(--ink-55); margin-top:12px; letter-spacing:.03em;}
 .fee-card .fc-unit.italic{font-style:italic; margin-top:6px;}
 @media(max-width:680px){.fee-card{grid-template-columns:1fr; gap:22px; padding:40px 26px;} .fee-card .fc-price{text-align:left;}}
-.fee-card .fc-note{white-space:normal; max-width:300px; margin:12px 0 0 auto; font-size:11.5px; line-height:1.55; font-style:italic; color:var(--ink-55);}
-@media(max-width:680px){.fee-card .fc-note{margin-left:0; max-width:none;}}
+/* left column runs the full card height so a note can sit at its foot, level with the last price line */
+.fee-card.fc-split{align-items:stretch;}
+.fee-card.fc-split > div:first-child{display:flex; flex-direction:column;}
+.fee-card.fc-split .fc-foot{margin-top:auto; padding-top:18px; max-width:540px; line-height:1.6;}
 /* secondary (onboarding) price stacked under the primary within a fee card */
 .fee-card .fc-sec{margin-top:22px; padding-top:16px; border-top:1px solid var(--line);}
 .fee-card .fc-sec .fc-sec-label{font-size:10.5px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-55); margin-bottom:8px;}
@@ -1593,18 +1595,18 @@ html{scrollbar-width:thin; scrollbar-color:var(--line-strong) transparent;}
       <div class="page" id="page-fees">
         <p class="lead reveal">Each property is billed under its own agreement. Management is 5% of the gross rents each building collects, subject to a monthly minimum, so the cost of management scales with the income it produces.</p>
         <div class="fee-cards reveal">
-          <div class="fee-card">
+          <div class="fee-card fc-split">
             <div>
               <div class="fc-label">Ongoing &middot; Per Property</div>
               <div class="fc-title">Full-Service Management</div>
               <div class="fc-desc">Day-to-day operations, including accounting, financial management, lease administration and NNN recoveries, maintenance coordination, compliance tracking and monthly reporting for each entity.</div>
+              <div class="fc-foot">Any forensic accounting or reconciliation work beyond this scope will be billed separately. An estimated cost will be presented to Ownership for approval before that work begins.</div>
             </div>
             <div class="fc-price">
               <div class="fc-amount">5%<sup>*</sup></div>
               <div class="fc-unit">of gross rents, each property</div>
               <div class="fc-unit">401 Baker: minimum $1,000 / month</div>
               <div class="fc-unit">405 Baker: minimum $1,500 / month</div>
-              <div class="fc-note">Any forensic accounting or reconciliation work beyond this scope will be billed separately. An estimated cost will be presented to Ownership for approval before that work begins.</div>
               <div class="fc-sec">
                 <div class="fc-sec-label">Onboarding &middot; One-Time</div>
                 <div class="fc-amount sm">$2,000 total<sup>**</sup></div>
